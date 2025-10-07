@@ -595,6 +595,13 @@ input {
     width: 400%
   }
 
+  .sec2{
+    height: 80vh;
+  }
+
+  #sec3{
+    height: 100vh;
+  }
   .card-container {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -612,4 +619,11 @@ input {
     height: 260px;
     object-fit: inherit;
   }
+.sec6{
+  height: 45vh;
+}
+    #foot{
+      height: 65vh;
+    }
+
 }
